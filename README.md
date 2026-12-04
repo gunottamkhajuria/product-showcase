@@ -16,6 +16,7 @@ cd product-showcase
 npm install
 npm run dev
 ```
+just for pull frequest
 Open **http://localhost:3000** — you'll see the store with placeholder ("TODO") content. Make it real.
 
 ### 3. Build, commit, and push to your fork
